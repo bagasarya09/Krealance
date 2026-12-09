@@ -8,9 +8,9 @@ export const works = [
     title: 'Kiyutz',
     category: 'Website',
     image: '/works/Kiyutz.webp',
-    alt: 'companyprofilewebumkm',
+    alt: 'Website company profile UMKM Kiyutz',
     description:
-      'Website UMKM Kiyutz Situs web usaha kecil Kiyutz, yang mengedepankan antarmuka modern dan responsif untuk menampilkan produk, menyajikan informasi bisnis, serta membantu pelanggan terhubung dengan merek tersebut.',
+      'Website UMKM Kiyutz dengan antarmuka modern dan responsif untuk menampilkan produk, menyajikan informasi bisnis, serta membantu pelanggan terhubung dengan merek tersebut.',
     tags: ['Landing Page', 'E-Commerce', 'UMKM'],
     demo: true,
     url: '',
@@ -20,7 +20,7 @@ export const works = [
     title: 'Banner & Poster Kegiatan Mahasiswa',
     category: 'Design Graphic',
     image: '/works/BannerPoster_Part1.webp',
-    alt: 'graphicdesignbanner',
+    alt: 'Desain banner dan poster kegiatan mahasiswa',
     description:
       'Pembuatan desain banner dan poster untuk mendukung kegiatan pengabdian masyarakat mahasiswa, dengan tema keberagaman dan nilai kemanusiaan.',
     tags: ['Poster', 'Banner', 'Kegiatan Kampus'],
@@ -32,7 +32,7 @@ export const works = [
     title: 'Thistory',
     category: 'Design UI/UX',
     image: '/works/Thistory.webp',
-    alt: 'designuiux',
+    alt: 'Desain UI/UX aplikasi baca dan tulis cerita Thistory',
     description:
       'Thistory adalah aplikasi untuk membaca dan menulis cerita. Aplikasi ini dirancang sebagai wadah sederhana untuk menyimpan ide, pengalaman, serta berbagai kisah yang ingin Anda tuangkan ke dalam kata-kata.',
     tags: ['Design UI/UX', 'Mobile'],
@@ -44,7 +44,7 @@ export const works = [
     title: 'BoothPop',
     category: 'Website',
     image: '/works/Boothpop.webp',
-    alt: 'photobothweb',
+    alt: 'Website photobooth interaktif BoothPop',
     description:
       'BoothPop sebuah bilik foto berbasis web yang interaktif dengan antarmuka responsif, memungkinkan pengguna untuk mengambil atau mengunggah foto, memilih tata letak, menambahkan filter, bingkai, serta stiker, lalu mengunduh hasil kreasi mereka.',
     tags: ['Landing Page', 'Company Profile'],
@@ -56,7 +56,7 @@ export const works = [
     title: 'Banner & Poster Kegiatan Mahasiswa',
     category: 'Design Graphic',
     image: '/works/BannerPoster_Part2.webp',
-    alt: 'landing-page-umkm',
+    alt: 'Desain banner dan poster kegiatan mahasiswa bagian 2',
     description:
       'Pembuatan desain banner dan poster untuk mendukung kegiatan pengabdian masyarakat mahasiswa, dengan tema keberagaman dan nilai kemanusiaan.',
     tags: ['Poster', 'Banner', 'Kegiatan Kampus'],
