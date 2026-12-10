@@ -2,14 +2,19 @@
 <html lang="id" prefix="og: https://ogp.me/ns#">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <link rel="icon" type="image/webp" href="/Krealance.webp" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Krealance — Jasa Website & Desain UI/UX</title>
     <meta
       name="description"
       content="Jasa pembuatan website mulai Rp349.000, desain UI/UX mulai Rp100.000, dan desain grafis Rp40.000/desain untuk UMKM, brand, dan startup."
     />
-    <meta name="robots" content="index, follow" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://krealance.my.id/" />
+
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Krealance" />
     <meta property="og:locale" content="id_ID" />
@@ -19,36 +24,36 @@
       property="og:description"
       content="Jasa pembuatan website mulai Rp349.000, desain UI/UX mulai Rp100.000, dan desain grafis Rp40.000/desain untuk UMKM, brand, dan startup."
     />
-    <meta property="og:image" content="https://krealance.my.id/og-krealance-v1.webp" />
-    <meta property="og:image:type" content="image/webp" />
+    <meta property="og:image" content="https://krealance.my.id/og-krealance.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
       content="Krealance — Ide besar. Kami wujudkan. Layanan website, desain UI/UX, dan desain grafis."
     />
+
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Krealance — Jasa Website &amp; Desain UI/UX" />
     <meta
       name="twitter:description"
       content="Jasa pembuatan website mulai Rp349.000, desain UI/UX mulai Rp100.000, dan desain grafis Rp40.000/desain untuk UMKM, brand, dan startup."
     />
-    <meta name="twitter:image" content="https://krealance.my.id/og-krealance-v1.webp" />
-    <meta
-      name="twitter:image:alt"
-      content="Krealance — Ide besar. Kami wujudkan. Layanan website, desain UI/UX, dan desain grafis."
-    />
+    <meta name="twitter:image" content="https://krealance.my.id/og-krealance.jpg" />
     <meta name="theme-color" content="#6d54e6" />
+
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "ProfessionalService",
         "name": "Krealance",
         "url": "https://krealance.my.id/",
+        "logo": "https://krealance.my.id/favicon-48x48.png",
+        "image": "https://krealance.my.id/og-krealance.jpg",
         "description": "Jasa pembuatan website mulai Rp349.000, desain UI/UX mulai Rp100.000, dan desain grafis Rp40.000/desain untuk UMKM, brand, dan startup.",
         "email": "krealance@gmail.com",
         "telephone": "+62-895-7031-01140",
-        "areaServed": "ID",
+        "areaServed": { "@type": "Country", "name": "Indonesia" },
         "knowsAbout": [
           "Jasa pembuatan website",
           "Desain UI/UX",
@@ -58,10 +63,17 @@
         ]
       }
     </script>
-    <title>Krealance — Jasa Website & Desain UI/UX</title>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Konten cadangan untuk crawler; digantikan React saat aplikasi jalan -->
+      <h1>Kami Bangun Solusi Digital yang Siap Berkembang</h1>
+      <p>
+        Krealance menyediakan jasa pembuatan website mulai Rp349.000, desain
+        UI/UX mulai Rp100.000, dan desain grafis Rp40.000/desain untuk UMKM,
+        brand, dan startup.
+      </p>
+    </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
